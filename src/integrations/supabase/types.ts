@@ -23,6 +23,7 @@ export type Database = {
           investment_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string
@@ -60,6 +61,7 @@ export type Database = {
           purpose: string
           verified: boolean
         }
+        ComputedFields: never
         Insert: {
           attempts?: number
           code_hash: string
@@ -97,6 +99,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           confirmed_at?: string | null
@@ -139,6 +142,7 @@ export type Database = {
           percentage: number
           referrer_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string
@@ -180,6 +184,7 @@ export type Database = {
           title: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -216,6 +221,7 @@ export type Database = {
           user_id: string
           wallet_address: string | null
         }
+        ComputedFields: never
         Insert: {
           block_reason?: string | null
           created_at?: string
@@ -273,6 +279,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           badge_color?: string
           bonus_percentage?: number
@@ -308,6 +315,7 @@ export type Database = {
           referred_id: string
           referrer_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string
@@ -344,6 +352,7 @@ export type Database = {
           updated_at: string
           usdt_address: string
         }
+        ComputedFields: never
         Insert: {
           active_investors_display?: number | null
           id?: string
@@ -376,6 +385,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           admin_reply?: string | null
           created_at?: string
@@ -410,6 +420,7 @@ export type Database = {
           type: Database["public"]["Enums"]["transaction_type"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string
@@ -436,6 +447,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
@@ -459,6 +471,7 @@ export type Database = {
           tx_hash: string | null
           withdrawal_id: string
         }
+        ComputedFields: never
         Insert: {
           actor_id?: string | null
           created_at?: string
@@ -498,6 +511,7 @@ export type Database = {
           user_id: string
           wallet_address: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           confirmed_at?: string | null
